@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(180deg, #ff758c, #ff7eb3);
+  overflow: hidden;
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contenedor {
+  text-align: center;
+  color: white;
+  animation: aparecer 2s ease;
+}
+
+.titulo {
+  font-size: 40px;
+  margin-bottom: 10px;
+  animation: latido 2s infinite;
+}
+
+.mensaje {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  animation: deslizar 2s ease;
+}
+
+.foto {
+  width: 260px;
+  border-radius: 25px;
+  box-shadow: 0 0 25px rgba(255,255,255,0.8);
+  animation: flotarFoto 4s ease-in-out infinite;
+}
+
+/* Corazones */
+.corazon {
+  position: absolute;
+  color: white;
+  font-size: 25px;
+  animation: flotar 6s linear infinite;
+}
+
+/* Animaciones */
+@keyframes flotar {
+  from {
+    bottom: -50px;
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    bottom: 110%;
+    opacity: 0;
+    transform: translateX(50px);
+  }
+}
+
+@keyframes aparecer {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes deslizar {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes latido {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+@keyframes flotarFoto {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
